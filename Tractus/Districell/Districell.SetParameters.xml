@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <setParameter name="IIS Web Application Name" value="190.15.194.95" />
+  <setParameter name="SQLConnection-Web.config Connection String" value="Data Source=190.15.194.95,14567;Initial Catalog=Districell;Persist Security Info=True;User ID=admin09;Password=Distri#2017;Connection Timeout=360000000" />
+  <setParameter name="SQLConnectionDistrosol-Web.config Connection String" value="Data Source=www6.baehost.com;Initial Catalog=distroso_Distrosol;Persist Security Info=True;User ID=distroso_admin09;Password=Adi+2012;Connection Timeout=36000000" />
+</parameters>

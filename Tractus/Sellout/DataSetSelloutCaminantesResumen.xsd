@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetSelloutCaminantesResumen" targetNamespace="http://tempuri.org/DataSetSelloutCaminantesResumen.xsd" xmlns:mstns="http://tempuri.org/DataSetSelloutCaminantesResumen.xsd" xmlns="http://tempuri.org/DataSetSelloutCaminantesResumen.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="SQLConnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SQLConnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.SQLConnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_SelloutCaminantesResumen2020TableAdapter" GeneratorDataComponentClassName="Vista_SelloutCaminantesResumen2020TableAdapter" Name="Vista_SelloutCaminantesResumen2020" UserDataComponentName="Vista_SelloutCaminantesResumen2020TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SQLConnection (Web.config)" DbObjectName="Districell.dbo.Vista_SelloutCaminantesResumen2020" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT idPersonal, Caminante, TotalPSR, ADepositar, AConfirmar, DeudaTotal, DeudaVencida, DeudaNoVencida, PorcentajeAtrasada, Semaforo, PorcentajeAtrasadaTotal, PorAtTotal FROM dbo.Vista_SelloutCaminantesResumen2020</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="idPersonal" DataSetColumn="idPersonal" />
+              <Mapping SourceColumn="Caminante" DataSetColumn="Caminante" />
+              <Mapping SourceColumn="TotalPSR" DataSetColumn="TotalPSR" />
+              <Mapping SourceColumn="ADepositar" DataSetColumn="ADepositar" />
+              <Mapping SourceColumn="AConfirmar" DataSetColumn="AConfirmar" />
+              <Mapping SourceColumn="DeudaTotal" DataSetColumn="DeudaTotal" />
+              <Mapping SourceColumn="DeudaVencida" DataSetColumn="DeudaVencida" />
+              <Mapping SourceColumn="DeudaNoVencida" DataSetColumn="DeudaNoVencida" />
+              <Mapping SourceColumn="PorcentajeAtrasada" DataSetColumn="PorcentajeAtrasada" />
+              <Mapping SourceColumn="Semaforo" DataSetColumn="Semaforo" />
+              <Mapping SourceColumn="PorcentajeAtrasadaTotal" DataSetColumn="PorcentajeAtrasadaTotal" />
+              <Mapping SourceColumn="PorAtTotal" DataSetColumn="PorAtTotal" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetSelloutCaminantesResumen" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetSelloutCaminantesResumen" msprop:Generator_UserDSName="DataSetSelloutCaminantesResumen">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_SelloutCaminantesResumen2020" msprop:Generator_TableClassName="Vista_SelloutCaminantesResumen2020DataTable" msprop:Generator_TableVarName="tableVista_SelloutCaminantesResumen2020" msprop:Generator_TablePropName="Vista_SelloutCaminantesResumen2020" msprop:Generator_RowDeletingName="Vista_SelloutCaminantesResumen2020RowDeleting" msprop:Generator_RowChangingName="Vista_SelloutCaminantesResumen2020RowChanging" msprop:Generator_RowEvHandlerName="Vista_SelloutCaminantesResumen2020RowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_SelloutCaminantesResumen2020RowDeleted" msprop:Generator_UserTableName="Vista_SelloutCaminantesResumen2020" msprop:Generator_RowChangedName="Vista_SelloutCaminantesResumen2020RowChanged" msprop:Generator_RowEvArgName="Vista_SelloutCaminantesResumen2020RowChangeEvent" msprop:Generator_RowClassName="Vista_SelloutCaminantesResumen2020Row">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idPersonal" msprop:Generator_ColumnVarNameInTable="columnidPersonal" msprop:Generator_ColumnPropNameInRow="idPersonal" msprop:Generator_ColumnPropNameInTable="idPersonalColumn" msprop:Generator_UserColumnName="idPersonal" type="xs:long" minOccurs="0" />
+              <xs:element name="Caminante" msprop:Generator_ColumnVarNameInTable="columnCaminante" msprop:Generator_ColumnPropNameInRow="Caminante" msprop:Generator_ColumnPropNameInTable="CaminanteColumn" msprop:Generator_UserColumnName="Caminante" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TotalPSR" msprop:Generator_ColumnVarNameInTable="columnTotalPSR" msprop:Generator_ColumnPropNameInRow="TotalPSR" msprop:Generator_ColumnPropNameInTable="TotalPSRColumn" msprop:Generator_UserColumnName="TotalPSR" type="xs:long" minOccurs="0" />
+              <xs:element name="ADepositar" msprop:Generator_ColumnVarNameInTable="columnADepositar" msprop:Generator_ColumnPropNameInRow="ADepositar" msprop:Generator_ColumnPropNameInTable="ADepositarColumn" msprop:Generator_UserColumnName="ADepositar" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AConfirmar" msprop:Generator_ColumnVarNameInTable="columnAConfirmar" msprop:Generator_ColumnPropNameInRow="AConfirmar" msprop:Generator_ColumnPropNameInTable="AConfirmarColumn" msprop:Generator_UserColumnName="AConfirmar" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DeudaTotal" msprop:Generator_ColumnVarNameInTable="columnDeudaTotal" msprop:Generator_ColumnPropNameInRow="DeudaTotal" msprop:Generator_ColumnPropNameInTable="DeudaTotalColumn" msprop:Generator_UserColumnName="DeudaTotal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DeudaVencida" msprop:Generator_ColumnVarNameInTable="columnDeudaVencida" msprop:Generator_ColumnPropNameInRow="DeudaVencida" msprop:Generator_ColumnPropNameInTable="DeudaVencidaColumn" msprop:Generator_UserColumnName="DeudaVencida" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DeudaNoVencida" msprop:Generator_ColumnVarNameInTable="columnDeudaNoVencida" msprop:Generator_ColumnPropNameInRow="DeudaNoVencida" msprop:Generator_ColumnPropNameInTable="DeudaNoVencidaColumn" msprop:Generator_UserColumnName="DeudaNoVencida" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PorcentajeAtrasada" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPorcentajeAtrasada" msprop:Generator_ColumnPropNameInRow="PorcentajeAtrasada" msprop:Generator_ColumnPropNameInTable="PorcentajeAtrasadaColumn" msprop:Generator_UserColumnName="PorcentajeAtrasada" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Semaforo" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnSemaforo" msprop:Generator_ColumnPropNameInRow="Semaforo" msprop:Generator_ColumnPropNameInTable="SemaforoColumn" msprop:Generator_UserColumnName="Semaforo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="24" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PorcentajeAtrasadaTotal" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPorcentajeAtrasadaTotal" msprop:Generator_ColumnPropNameInRow="PorcentajeAtrasadaTotal" msprop:Generator_ColumnPropNameInTable="PorcentajeAtrasadaTotalColumn" msprop:Generator_UserColumnName="PorcentajeAtrasadaTotal" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PorAtTotal" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPorAtTotal" msprop:Generator_ColumnPropNameInRow="PorAtTotal" msprop:Generator_ColumnPropNameInTable="PorAtTotalColumn" msprop:Generator_UserColumnName="PorAtTotal" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

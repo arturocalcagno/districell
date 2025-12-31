@@ -1,0 +1,109 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="SiteMapaSellout.Master.vb" Inherits="Districell.SiteMapaSellout" %>
+
+<%@ Register assembly="AjaxControlToolkit" namespace="AjaxControlToolkit" tagprefix="asp" %>
+
+<!DOCTYPE html>
+<html lang="es">
+<head id="Head1" runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title></title>
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<script type="text/javascript" src="Scripts/jquery-1.7.1.min.js"></script>
+<link href="http://fonts.googleapis.com/css?family=Open+Sans:400,300,600|Archivo+Narrow:400,700" rel="stylesheet" type="text/css" />
+<link href="css/mapasellout.css" rel="stylesheet" type="text/css" media="all" />
+<!--[if IE 6]>
+<link href="default_ie6.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+    <style type="text/css">
+        .content-wrapper {
+            height: 69px;
+        }
+        .float-left {
+            height: 0px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <header>
+                
+                <%--<asp:ScriptManager runat="server" EnableScriptGlobalization="True" EnablePageMethods="True" AsyncPostBackTimeOut="560000"></asp:ScriptManager>--%>
+               <asp:ScriptManager runat="server" EnableScriptGlobalization="True" EnablePageMethods="True"></asp:ScriptManager>
+                <asp:UpdatePanel ID="UpdatePanel1" runat="server">
+                    <ContentTemplate>
+                <div class="content-wrapper">
+                    <div class="float-left">
+                        <div id="logo">
+			                <h1><a>Districell Gestión</a></h1>
+                            <h2><a href="../Sellout/Sellout2.aspx">Sellout</a></h2> 
+                        </div>
+                    </div>
+                        <nav style="height: 0px">
+                            <ul id="menu">
+                                <asp:Menu ID="Menu1" runat="server" 
+                    EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal" 
+                                    DynamicPopOutImageTextFormatString="Expandir {0}" 
+                                    ScrollDownText="Desplazar hacia abajo" ScrollUpText="Desplazar hacia arriba" 
+                                    StaticPopOutImageTextFormatString="Expandir {0}" CssClass="menu">
+                    <Items>
+                        <asp:MenuItem Text="Módulos" Value="Módulos">
+                            <asp:MenuItem NavigateUrl="~/Administracion/Administracion3.aspx" Text="SIMS" Value="SIMS"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Gestion/Gestion3.aspx" Text="Gestión" Value="Gestión"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Operaciones" Value="Operaciones">
+                            <asp:MenuItem NavigateUrl="~/Sellout/ImportacionesSellout.aspx" Text="Importación" Value="Importación"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/DepositosBancoNew2.aspx" Text="Depósitos Bancos PSR" Value="Depósitos Bancos PSR"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/Contratos.aspx" Text="Contratos" Value="Contratos"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Consultas" Value="Consultas">
+                            <asp:MenuItem NavigateUrl="~/Sellout/Resumen.aspx" Text="Resumen Cta.Cte." Value="Resumen Cta.Cte."></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/ResumenHruta.aspx" Text="Resumen H.Ruta" Value="Resumen H.Ruta"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/MovimientosNew2.aspx" Text="Movimientos" Value="Movimientos"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/ImpoSaldosNew2.aspx" Text="Saldos Sellout" Value="Saldos Sellout"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/ReportesVentas.aspx" Text="Reportes Ventas" Value="Reportes Ventas"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/ComisionesPSR.aspx" Text="Comisiones PSR" Value="Comisiones PSR"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/Quiebres.aspx" Text="Quiebres" Value="Quiebres"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/MapaUltimaPosicion.aspx" Text="Mapa Última Posición" Value="MapaUltimaPosicion"></asp:MenuItem> 
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Parámetros" Value="Parámetros">
+                            <asp:MenuItem NavigateUrl="~/Sellout/SaldosIniciales.aspx" Text="Saldos Iniciales" Value="Saldos Iniciales"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/Categorias.aspx" Text="Categorías" Value="Categorías"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/Bancos.aspx" Text="Bancos" Value="Bancos"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Sellout/MotivosNoCobranza.aspx" Text="Motivos No Cobranza" Value="Motivos No Cobranza"></asp:MenuItem>
+                        </asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+                            </ul>
+                        </nav>
+                    <section id="login">
+                            <asp:LoginView ID="LoginView1" runat="server" ViewStateMode="Disabled">
+                                <AnonymousTemplate>
+                                    <ul>                                        
+                                        <li><a id="A2" runat="server" href="~/Default.aspx">Ingresar</a></li>
+                                    </ul>
+                                </AnonymousTemplate>
+                                <LoggedInTemplate>
+                                    <p>
+                                        <a id="A3" runat="server" class="username"><asp:LoginName ID="LoginName1" runat="server" CssClass="username" /></a>
+                                        <asp:LoginStatus ID="LoginStatus1" runat="server" LogoutAction="Redirect" LogoutText="Salir" LogoutPageUrl="~/Default.aspx" />
+                                    </p>
+                                </LoggedInTemplate>
+                            </asp:LoginView>
+                        </section>
+                    </div>
+                        </ContentTemplate>
+                </asp:UpdatePanel>
+            </header>
+        <div id="wrapper">
+                <div id="page" class="container">
+            <asp:ContentPlaceHolder runat="server" ID="MainContent" >
+            </asp:ContentPlaceHolder>
+    </div>
+            </div>
+        <div id="footer" runat="server">
+<p>&copy; <a href="http://arturocalcagno.com">Arturo Calcagno</a> para Districell.com</p>
+</div>
+    </form>
+</body>
+</html>

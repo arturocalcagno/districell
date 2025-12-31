@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetSelloutMovimientos2PSR" targetNamespace="http://tempuri.org/DataSetSelloutMovimientos2PSR.xsd" xmlns:mstns="http://tempuri.org/DataSetSelloutMovimientos2PSR.xsd" xmlns="http://tempuri.org/DataSetSelloutMovimientos2PSR.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="DistricellConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="DistricellConnectionString (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.DistricellConnectionString.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_SelloutMovimientos2PSRTableAdapter" GeneratorDataComponentClassName="Vista_SelloutMovimientos2PSRTableAdapter" Name="Vista_SelloutMovimientos2PSR" UserDataComponentName="Vista_SelloutMovimientos2PSRTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="DistricellConnectionString (Web.config)" DbObjectName="Districell.dbo.Vista_SelloutMovimientos2PSR" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT Fecha, Hora, Concepto, Importe, idPSR, DetallePSR, Ventas, Ventas4, Ventas2, Pagos FROM dbo.Vista_SelloutMovimientos2PSR</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Fecha" DataSetColumn="Fecha" />
+              <Mapping SourceColumn="Hora" DataSetColumn="Hora" />
+              <Mapping SourceColumn="Concepto" DataSetColumn="Concepto" />
+              <Mapping SourceColumn="Importe" DataSetColumn="Importe" />
+              <Mapping SourceColumn="idPSR" DataSetColumn="idPSR" />
+              <Mapping SourceColumn="DetallePSR" DataSetColumn="DetallePSR" />
+              <Mapping SourceColumn="Ventas" DataSetColumn="Ventas" />
+              <Mapping SourceColumn="Ventas4" DataSetColumn="Ventas4" />
+              <Mapping SourceColumn="Ventas2" DataSetColumn="Ventas2" />
+              <Mapping SourceColumn="Pagos" DataSetColumn="Pagos" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetSelloutMovimientos2PSR" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSetSelloutMovimientos2PSR" msprop:Generator_DataSetName="DataSetSelloutMovimientos2PSR">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_SelloutMovimientos2PSR" msprop:Generator_RowEvHandlerName="Vista_SelloutMovimientos2PSRRowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_SelloutMovimientos2PSRRowDeleted" msprop:Generator_RowDeletingName="Vista_SelloutMovimientos2PSRRowDeleting" msprop:Generator_RowEvArgName="Vista_SelloutMovimientos2PSRRowChangeEvent" msprop:Generator_TablePropName="Vista_SelloutMovimientos2PSR" msprop:Generator_RowChangedName="Vista_SelloutMovimientos2PSRRowChanged" msprop:Generator_RowChangingName="Vista_SelloutMovimientos2PSRRowChanging" msprop:Generator_TableClassName="Vista_SelloutMovimientos2PSRDataTable" msprop:Generator_RowClassName="Vista_SelloutMovimientos2PSRRow" msprop:Generator_TableVarName="tableVista_SelloutMovimientos2PSR" msprop:Generator_UserTableName="Vista_SelloutMovimientos2PSR">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Fecha" msprop:Generator_ColumnPropNameInRow="Fecha" msprop:Generator_ColumnPropNameInTable="FechaColumn" msprop:Generator_ColumnVarNameInTable="columnFecha" msprop:Generator_UserColumnName="Fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Hora" msprop:Generator_ColumnPropNameInRow="Hora" msprop:Generator_ColumnPropNameInTable="HoraColumn" msprop:Generator_ColumnVarNameInTable="columnHora" msprop:Generator_UserColumnName="Hora" type="xs:duration" minOccurs="0" />
+              <xs:element name="Concepto" msprop:Generator_ColumnPropNameInRow="Concepto" msprop:Generator_ColumnPropNameInTable="ConceptoColumn" msprop:Generator_ColumnVarNameInTable="columnConcepto" msprop:Generator_UserColumnName="Concepto" type="xs:long" minOccurs="0" />
+              <xs:element name="Importe" msprop:Generator_ColumnPropNameInRow="Importe" msprop:Generator_ColumnPropNameInTable="ImporteColumn" msprop:Generator_ColumnVarNameInTable="columnImporte" msprop:Generator_UserColumnName="Importe" type="xs:decimal" minOccurs="0" />
+              <xs:element name="idPSR" msprop:Generator_ColumnPropNameInRow="idPSR" msprop:Generator_ColumnPropNameInTable="idPSRColumn" msprop:Generator_ColumnVarNameInTable="columnidPSR" msprop:Generator_UserColumnName="idPSR" type="xs:long" minOccurs="0" />
+              <xs:element name="DetallePSR" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="DetallePSR" msprop:Generator_ColumnPropNameInTable="DetallePSRColumn" msprop:Generator_ColumnVarNameInTable="columnDetallePSR" msprop:Generator_UserColumnName="DetallePSR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="203" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ventas" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Ventas" msprop:Generator_ColumnPropNameInTable="VentasColumn" msprop:Generator_ColumnVarNameInTable="columnVentas" msprop:Generator_UserColumnName="Ventas" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Ventas4" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Ventas4" msprop:Generator_ColumnPropNameInTable="Ventas4Column" msprop:Generator_ColumnVarNameInTable="columnVentas4" msprop:Generator_UserColumnName="Ventas4" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Ventas2" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Ventas2" msprop:Generator_ColumnPropNameInTable="Ventas2Column" msprop:Generator_ColumnVarNameInTable="columnVentas2" msprop:Generator_UserColumnName="Ventas2" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Pagos" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Pagos" msprop:Generator_ColumnPropNameInTable="PagosColumn" msprop:Generator_ColumnVarNameInTable="columnPagos" msprop:Generator_UserColumnName="Pagos" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

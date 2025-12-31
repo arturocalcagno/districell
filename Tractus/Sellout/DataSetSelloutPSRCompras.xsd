@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetSelloutPSRCompras" targetNamespace="http://tempuri.org/DataSetSelloutPSRCompras.xsd" xmlns:mstns="http://tempuri.org/DataSetSelloutPSRCompras.xsd" xmlns="http://tempuri.org/DataSetSelloutPSRCompras.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="SQLConnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SQLConnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.SQLConnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_SelloutPSRComprasTableAdapter" GeneratorDataComponentClassName="Vista_SelloutPSRComprasTableAdapter" Name="Vista_SelloutPSRCompras" UserDataComponentName="Vista_SelloutPSRComprasTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SQLConnection (Web.config)" DbObjectName="Districell.dbo.Vista_SelloutPSRCompras" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT idPSR, ComprasBrutas, ComprasNetas, Comision, Anio, Mes, NombreMes, MesAnio, CodigoPSR, NombrePSR, Caminante, Visita, idPersonal FROM dbo.Vista_SelloutPSRCompras</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="idPSR" DataSetColumn="idPSR" />
+              <Mapping SourceColumn="ComprasBrutas" DataSetColumn="ComprasBrutas" />
+              <Mapping SourceColumn="ComprasNetas" DataSetColumn="ComprasNetas" />
+              <Mapping SourceColumn="Comision" DataSetColumn="Comision" />
+              <Mapping SourceColumn="Anio" DataSetColumn="Anio" />
+              <Mapping SourceColumn="Mes" DataSetColumn="Mes" />
+              <Mapping SourceColumn="NombreMes" DataSetColumn="NombreMes" />
+              <Mapping SourceColumn="MesAnio" DataSetColumn="MesAnio" />
+              <Mapping SourceColumn="CodigoPSR" DataSetColumn="CodigoPSR" />
+              <Mapping SourceColumn="NombrePSR" DataSetColumn="NombrePSR" />
+              <Mapping SourceColumn="Caminante" DataSetColumn="Caminante" />
+              <Mapping SourceColumn="Visita" DataSetColumn="Visita" />
+              <Mapping SourceColumn="idPersonal" DataSetColumn="idPersonal" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetSelloutPSRCompras" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetSelloutPSRCompras" msprop:Generator_UserDSName="DataSetSelloutPSRCompras">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_SelloutPSRCompras" msprop:Generator_TableClassName="Vista_SelloutPSRComprasDataTable" msprop:Generator_TableVarName="tableVista_SelloutPSRCompras" msprop:Generator_TablePropName="Vista_SelloutPSRCompras" msprop:Generator_RowDeletingName="Vista_SelloutPSRComprasRowDeleting" msprop:Generator_RowChangingName="Vista_SelloutPSRComprasRowChanging" msprop:Generator_RowEvHandlerName="Vista_SelloutPSRComprasRowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_SelloutPSRComprasRowDeleted" msprop:Generator_UserTableName="Vista_SelloutPSRCompras" msprop:Generator_RowChangedName="Vista_SelloutPSRComprasRowChanged" msprop:Generator_RowEvArgName="Vista_SelloutPSRComprasRowChangeEvent" msprop:Generator_RowClassName="Vista_SelloutPSRComprasRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idPSR" msprop:Generator_ColumnVarNameInTable="columnidPSR" msprop:Generator_ColumnPropNameInRow="idPSR" msprop:Generator_ColumnPropNameInTable="idPSRColumn" msprop:Generator_UserColumnName="idPSR" type="xs:long" minOccurs="0" />
+              <xs:element name="ComprasBrutas" msprop:Generator_ColumnVarNameInTable="columnComprasBrutas" msprop:Generator_ColumnPropNameInRow="ComprasBrutas" msprop:Generator_ColumnPropNameInTable="ComprasBrutasColumn" msprop:Generator_UserColumnName="ComprasBrutas" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ComprasNetas" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnComprasNetas" msprop:Generator_ColumnPropNameInRow="ComprasNetas" msprop:Generator_ColumnPropNameInTable="ComprasNetasColumn" msprop:Generator_UserColumnName="ComprasNetas" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Comision" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnComision" msprop:Generator_ColumnPropNameInRow="Comision" msprop:Generator_ColumnPropNameInTable="ComisionColumn" msprop:Generator_UserColumnName="Comision" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Anio" msprop:Generator_ColumnVarNameInTable="columnAnio" msprop:Generator_ColumnPropNameInRow="Anio" msprop:Generator_ColumnPropNameInTable="AnioColumn" msprop:Generator_UserColumnName="Anio" type="xs:int" minOccurs="0" />
+              <xs:element name="Mes" msprop:Generator_ColumnVarNameInTable="columnMes" msprop:Generator_ColumnPropNameInRow="Mes" msprop:Generator_ColumnPropNameInTable="MesColumn" msprop:Generator_UserColumnName="Mes" type="xs:int" minOccurs="0" />
+              <xs:element name="NombreMes" msprop:Generator_ColumnVarNameInTable="columnNombreMes" msprop:Generator_ColumnPropNameInRow="NombreMes" msprop:Generator_ColumnPropNameInTable="NombreMesColumn" msprop:Generator_UserColumnName="NombreMes" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MesAnio" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnMesAnio" msprop:Generator_ColumnPropNameInRow="MesAnio" msprop:Generator_ColumnPropNameInTable="MesAnioColumn" msprop:Generator_UserColumnName="MesAnio" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CodigoPSR" msprop:Generator_ColumnVarNameInTable="columnCodigoPSR" msprop:Generator_ColumnPropNameInRow="CodigoPSR" msprop:Generator_ColumnPropNameInTable="CodigoPSRColumn" msprop:Generator_UserColumnName="CodigoPSR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NombrePSR" msprop:Generator_ColumnVarNameInTable="columnNombrePSR" msprop:Generator_ColumnPropNameInRow="NombrePSR" msprop:Generator_ColumnPropNameInTable="NombrePSRColumn" msprop:Generator_UserColumnName="NombrePSR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Caminante" msprop:Generator_ColumnVarNameInTable="columnCaminante" msprop:Generator_ColumnPropNameInRow="Caminante" msprop:Generator_ColumnPropNameInTable="CaminanteColumn" msprop:Generator_UserColumnName="Caminante" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="202" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Visita" msprop:Generator_ColumnVarNameInTable="columnVisita" msprop:Generator_ColumnPropNameInRow="Visita" msprop:Generator_ColumnPropNameInTable="VisitaColumn" msprop:Generator_UserColumnName="Visita" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="idPersonal" msprop:Generator_ColumnVarNameInTable="columnidPersonal" msprop:Generator_ColumnPropNameInRow="idPersonal" msprop:Generator_ColumnPropNameInTable="idPersonalColumn" msprop:Generator_UserColumnName="idPersonal" type="xs:long" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Vista_SelloutPSRCompras" />
+      <xs:field xpath="mstns:idPersonal" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

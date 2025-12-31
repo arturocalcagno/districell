@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetBloquesMesActual" targetNamespace="http://tempuri.org/DataSetBloquesMesActual.xsd" xmlns:mstns="http://tempuri.org/DataSetBloquesMesActual.xsd" xmlns="http://tempuri.org/DataSetBloquesMesActual.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="SQLConnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SQLConnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.SQLConnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_BloquesMesActualNewTableAdapter" GeneratorDataComponentClassName="Vista_BloquesMesActualNewTableAdapter" Name="Vista_BloquesMesActualNew" UserDataComponentName="Vista_BloquesMesActualNewTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SQLConnection (Web.config)" DbObjectName="Districell.dbo.Vista_BloquesMesActualNew" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT Bloque, Total FROM dbo.Vista_BloquesMesActualNew</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Bloque" DataSetColumn="Bloque" />
+              <Mapping SourceColumn="Total" DataSetColumn="Total" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetBloquesMesActual" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetBloquesMesActual" msprop:Generator_UserDSName="DataSetBloquesMesActual">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_BloquesMesActualNew" msprop:Generator_TableClassName="Vista_BloquesMesActualNewDataTable" msprop:Generator_TableVarName="tableVista_BloquesMesActualNew" msprop:Generator_TablePropName="Vista_BloquesMesActualNew" msprop:Generator_RowDeletingName="Vista_BloquesMesActualNewRowDeleting" msprop:Generator_RowChangingName="Vista_BloquesMesActualNewRowChanging" msprop:Generator_RowEvHandlerName="Vista_BloquesMesActualNewRowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_BloquesMesActualNewRowDeleted" msprop:Generator_UserTableName="Vista_BloquesMesActualNew" msprop:Generator_RowChangedName="Vista_BloquesMesActualNewRowChanged" msprop:Generator_RowEvArgName="Vista_BloquesMesActualNewRowChangeEvent" msprop:Generator_RowClassName="Vista_BloquesMesActualNewRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Bloque" msprop:Generator_ColumnVarNameInTable="columnBloque" msprop:Generator_ColumnPropNameInRow="Bloque" msprop:Generator_ColumnPropNameInTable="BloqueColumn" msprop:Generator_UserColumnName="Bloque" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_ColumnVarNameInTable="columnTotal" msprop:Generator_ColumnPropNameInRow="Total" msprop:Generator_ColumnPropNameInTable="TotalColumn" msprop:Generator_UserColumnName="Total" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

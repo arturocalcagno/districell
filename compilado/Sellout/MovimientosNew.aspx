@@ -1,0 +1,254 @@
+﻿<%@ Page Title="Consultas -> Movimientos" Language="vb" EnableEventValidation ="false" AutoEventWireup="false" MasterPageFile="~/SiteSellout.Master" CodeBehind="MovimientosNew.aspx.vb" Inherits="Districell.MovimientosNew" %>
+
+<%@ Register assembly="AjaxControlToolkit" namespace="AjaxControlToolkit" tagprefix="asp" %>
+
+<%@ Register Assembly="Microsoft.ReportViewer.WebForms" Namespace="Microsoft.Reporting.WebForms" TagPrefix="rsweb" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
+    <hgroup class="title">
+        <h1><%: Page.Title %></h1>
+    </hgroup>
+    <asp:UpdatePanel ID="UpdatePanel1" runat="server">
+        <ContentTemplate>  
+            <asp:Panel ID="panelExpandMovimientos" runat="server" Width="911px" CssClass="panel">
+                                <table style="width: 100%">
+                                    <tr>
+                                        <td align="left" class="auto-style47" style="height: 24px">Movimientos de Sellout
+                                        </td>
+                                    </tr>
+                                </table>
+                        </asp:Panel>    
+        <asp:Panel ID="PanelMovimientos" runat="server" Width="911px" BorderStyle="Groove" BorderWidth="1px" 
+                Height="141px" Wrap="False">
+            <table style="width: 100%; height: 23px;">
+                <tr>
+                    <td>
+                        <asp:Label ID="lblKeyword1" runat="server" Text="Desde"></asp:Label>
+                    </td>
+                    <td>
+                        <asp:TextBox ID="txtFechaDesde" runat="server" AutoPostBack="True" Height="15px" Width="70px"></asp:TextBox>
+                            <asp:CalendarExtender ID="txtFechaDesde_CalendarExtender" runat="server" Enabled="True" Format="dd/MM/yyyy" TargetControlID="txtFechaDesde">
+                            </asp:CalendarExtender>
+                    </td>
+                    <td>
+                        <asp:Label ID="lblKeyword2" runat="server" Text="Hasta"></asp:Label>
+                    </td>
+                    <td>
+                        <asp:TextBox ID="txtFechaHasta" runat="server" AutoPostBack="True" Height="15px" Width="70px"></asp:TextBox>
+                            <asp:CalendarExtender ID="txtFechaHasta_CalendarExtender" runat="server" Enabled="True" Format="dd/MM/yyyy" TargetControlID="txtFechaHasta">
+                            </asp:CalendarExtender>
+                    </td>
+                    <td style="width: 81px">
+                        <asp:Label ID="Label21" runat="server" Text="Caminante"></asp:Label>
+                    </td>
+                    <td style="width: 29px">
+                        <asp:DropDownList ID="DropDownListCaminantesFiltro" runat="server" AppendDataBoundItems="True" AutoPostBack="True" DataSourceID="SqlDataSourceDatosCaminantesFiltro" DataTextField="Caminante" DataValueField="idPersonal" Width="250px">
+                            <asp:ListItem>Todos</asp:ListItem>
+                        </asp:DropDownList>
+                    </td>
+                    <td rowspan="2" style="width: 63px">
+                        <asp:Panel ID="PanelConceptos" runat="server" Height="107px" Width="192px" ScrollBars="Vertical" style="text-align: left" BorderStyle="Solid" BorderWidth="1px">
+                            <asp:GridView ID="GridViewDatosConceptos" runat="server" AutoGenerateColumns="False" cssclass="gridView"
+                                    DataSourceID="SqlDataSourceDatosConceptosFiltro" GridLines="Vertical" 
+                                    PageSize="6" 
+                                    CaptionAlign="Top" Height="68px" DataKeyNames="Concepto" 
+                                    EnablePersistedSelection="True" EnableSortingAndPagingCallbacks="True" 
+                                    ShowHeaderWhenEmpty="False" HorizontalAlign="Left" Width="148px" >
+                                    <Columns>                                       
+                                        <asp:BoundField DataField="Concepto" HeaderText="Concepto" SortExpression="Concepto" 
+                                            Visible="False" InsertVisible="False" ReadOnly="True" />
+                                        <asp:TemplateField HeaderText="Sel.">
+                                             <ItemTemplate>
+                                                  <asp:CheckBox ID="chkConcepto" runat="server" />
+                                             </ItemTemplate>
+                                        </asp:TemplateField>                     
+                                        <asp:BoundField DataField="Descripcion" HeaderText="Detalle" SortExpression="Descripcion" />
+                                    </Columns>
+                                    <SelectedRowStyle cssclass="gridViewSelectedRow" />
+                                    <HeaderStyle CssClass="gridviewHeader" />
+                                </asp:GridView>
+                        </asp:Panel>
+                    </td>
+                    <td>
+                        <asp:ImageButton ID="ImgBBuscarMovimientos" runat="server" Height="20px" ImageUrl="~/Images/Icons/buscar.png" ToolTip="Buscar" Width="20px" />
+                    </td>
+                    <td style="text-align: center">
+                        <asp:Label ID="Label4" runat="server" Text="Total"></asp:Label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <asp:CheckBox ID="chkDetallado" runat="server" Text="Detallado" />
+                    </td>
+                    <td colspan="2">
+                        <asp:Label ID="lblKeyword3" runat="server" Text="PSR"></asp:Label>
+                    </td>
+                    <td colspan="2">
+                        <asp:TextBox ID="txtPSR" runat="server" Width="170px" AutoPostBack="True" ToolTip="Código / Nombre PSR a Buscar"></asp:TextBox>
+                    </td>
+                    <td style="width: 29px">
+                        <asp:ListSearchExtender ID="ListSearchExtender1" runat="server" TargetControlID="DropDownListPSRFiltro" PromptText="" ></asp:ListSearchExtender>
+                        <asp:DropDownList ID="DropDownListPSRFiltro" runat="server" AppendDataBoundItems="True" AutoPostBack="True" DataSourceID="SqlDataSourceDatosPSRFiltro" DataTextField="DetallePSR" DataValueField="idPSR" Width="250px">
+                            <asp:ListItem>Todos</asp:ListItem>
+                        </asp:DropDownList>                       
+                    </td>
+                    <td>
+                        <asp:ImageButton ID="ImgBTodosMovimientos" runat="server" Height="20px" ImageUrl="~/Images/Icons/borrar.png" ToolTip="Todos" Width="20px" />
+                    </td>
+                    <td>
+                        <asp:TextBox ID="txtTotalConsultaMovimientos" runat="server" Enabled="False" Width="50px"></asp:TextBox>
+                    </td>
+                </tr>
+            </table>  
+            <table style="width: 100%;">
+                <tr>
+                    <td style="height: 23px">
+                        <asp:Label ID="labelMessageMovimientos" runat="server" Font-Bold="True" Font-Size="Medium" ForeColor="Red"></asp:Label>
+                    </td>
+                </tr>
+            </table>                  
+            </asp:Panel> 
+            <asp:Panel ID="PanelResultados" runat="server" Width="911px" BorderStyle="Groove" BorderWidth="1px">                               
+                <table style="width: 100%;">
+                    <tr>
+                        <td style="text-align: right; width: 745px">
+                            <asp:Label ID="Label23" runat="server" Text="Conceptos 1 = $ "></asp:Label>
+                        </td>
+                        <td style="text-align: right; width: 687px">
+                            <asp:TextBox ID="txtSumaConceptos1" runat="server" Enabled="False" Width="60px">0</asp:TextBox>
+                        </td>
+                        <td style="text-align: right; width: 745px">
+                            <asp:Label ID="Label22" runat="server" Text="Conceptos 4 = $ "></asp:Label>
+                        </td>
+                        <td style="text-align: right; width: 703px">
+                            <asp:TextBox ID="txtSumaConceptos4" runat="server" Enabled="False" Width="60px">0</asp:TextBox>
+                        </td>
+                        <td style="text-align: right; width: 745px">
+                            <asp:Label ID="Label24" runat="server" Text="Conceptos 6 = $ "></asp:Label>
+                        </td>
+                        <td style="text-align: right; width: 674px">
+                            <asp:TextBox ID="txtSumaConceptos6" runat="server" Enabled="False" Width="60px">0</asp:TextBox>
+                        </td>
+                        <td style="text-align: right; width: 745px">
+                            <asp:Label ID="Label25" runat="server" Text="Conceptos 8 = $ "></asp:Label>
+                        </td>
+                        <td style="text-align: right; ">
+                            <asp:TextBox ID="txtSumaConceptos8" runat="server" Enabled="False" Width="60px">0</asp:TextBox>
+                        </td>
+                    </tr>
+                </table>
+            </asp:Panel>
+            <asp:Panel ID="PanelGrillaMovimientos" runat="server" Height="273px" 
+                                Width="911px" Wrap="False" BorderStyle="Groove" 
+                                BorderWidth="1px" ScrollBars="Vertical" Visible="False">
+                                <asp:GridView ID="GridViewDatosMovimientos" runat="server" AutoGenerateColumns="False" cssclass="gridView"
+                                    DataSourceID="SqlDataSourceDatosMovimientos" GridLines="Vertical" Width="884px" 
+                                    Height="68px" DataKeyNames="idSelloutMovimiento" HorizontalAlign="Left" >
+                                    <Columns>
+                                        <asp:BoundField DataField="idSelloutMovimiento" HeaderText="idSelloutMovimiento" SortExpression="idSelloutMovimiento" 
+                                            Visible="False" InsertVisible="False" ReadOnly="True" />
+                                        <asp:BoundField DataField="Fecha" HeaderText="Fecha" SortExpression="Fecha" DataFormatString="{0:dd/MM/yyyy}" />
+                                        <asp:BoundField DataField="Hora" HeaderText="Hora" SortExpression="Hora" />                       
+                                        <asp:BoundField DataField="Descripcion" HeaderText="Detalle" SortExpression="Descripcion" />
+                                        <asp:BoundField DataField="Importe" HeaderText="Importe" SortExpression="Importe" />
+                                        <asp:BoundField DataField="Caminante" HeaderText="Caminante" SortExpression="Caminante" />
+                                        <asp:BoundField DataField="CelCaminante" HeaderText="Cel.Caminante" SortExpression="CelCaminante" />
+                                        <asp:BoundField DataField="CodigoPSR" HeaderText="Cód.PSR" SortExpression="CodigoPSR" />
+                                        <asp:BoundField DataField="NombrePSR" HeaderText="Nombre PSR" SortExpression="NombrePSR" />
+                                        <asp:BoundField DataField="NroPosPSR" HeaderText="Pos PSR" SortExpression="NroPosPSR" />
+                                        <asp:BoundField DataField="NIM" HeaderText="NIM" SortExpression="NIM" />
+                                        <asp:BoundField DataField="Usuario" HeaderText="Usuario" SortExpression="Usuario" />
+                                        <asp:BoundField DataField="Observaciones" HeaderText="Observaciones" SortExpression="Observaciones" />
+                                    </Columns>
+                                    <SelectedRowStyle cssclass="gridViewSelectedRow" />
+                                    <HeaderStyle CssClass="gridviewHeader" />
+                                </asp:GridView>
+                              </asp:Panel> 
+            <asp:Panel ID="PanelGrillaMovimientos6" runat="server" Height="273px" 
+                                Width="911px" Wrap="False" BorderStyle="Groove" 
+                                BorderWidth="1px" ScrollBars="Vertical" Visible="False">
+                                <asp:GridView ID="GridViewDatosMovimientos6" runat="server" AutoGenerateColumns="False" cssclass="gridView"
+                                    DataSourceID="SqlDataSourceDatosMovimientos6" GridLines="Vertical" Width="884px" 
+                                    Height="68px" DataKeyNames="Caminante" HorizontalAlign="Left" >
+                                    <Columns>
+                                        <asp:BoundField DataField="Caminante" HeaderText="Caminante" SortExpression="Caminante" />
+                                        <asp:BoundField DataField="CelCaminante" HeaderText="Cel.Caminante" SortExpression="CelCaminante" />
+                                        <asp:BoundField DataField="Descripcion" HeaderText="Descripción" SortExpression="Descripcion" />
+                                        <asp:BoundField DataField="Total" HeaderText="Total" SortExpression="Total" />
+                                    </Columns>
+                                    <SelectedRowStyle cssclass="gridViewSelectedRow" />
+                                    <HeaderStyle CssClass="gridviewHeader" />
+                                </asp:GridView>
+                              </asp:Panel>            
+            <input id="hideCampo" runat="server" type="hidden" />    
+            <input id="hideConsulta" runat="server" type="hidden" /> 
+            <input id="hideidCaminanteFiltro" runat="server" type="hidden" />
+            <input id="hideidPSRFiltro" runat="server" type="hidden" />
+            <input id="hideConceptoFiltro" runat="server" type="hidden" />       
+            </ContentTemplate>
+    </asp:UpdatePanel>   
+    <br />
+    <asp:UpdatePanel ID="UpdatePanel3" runat="server">
+        <ContentTemplate>
+            <asp:Panel ID="PanelConsolidado" runat="server" Visible="false">
+                <rsweb:ReportViewer ID="ReportViewer2" runat="server" Font-Names="Verdana" Font-Size="8pt"
+                        ShowBackButton="False" ShowFindControls="False" ShowRefreshButton="False"
+                        ShowWaitControlCancelLink="False" ShowZoomControl="False" WaitMessageFont-Names="Verdana"
+                        WaitMessageFont-Size="14pt" Enabled="False"
+                        CssClass="aspNetDisabled" 
+                        Width="900px" KeepSessionAlive="True" ShowPageNavigationControls="True">                                        
+                    <LocalReport EnableExternalImages="True">
+                    </LocalReport>                                       
+                 </rsweb:ReportViewer>
+            </asp:Panel>
+        </ContentTemplate>
+    </asp:UpdatePanel>
+
+    <asp:UpdatePanel ID="UpdatePanel2" runat="server">
+        <ContentTemplate>
+            <asp:Panel ID="PanelInforme" runat="server" Visible="false">
+                <table>
+                        <tr>
+                            <td>
+                                <asp:Button ID="cmdInformeSelloutMovimientos" runat="server" cssclass="button" Text="Informe Movimientos de Sellout" Width="900px" Enabled="False" />
+                            </td>
+                        </tr>
+                    </table>
+            </asp:Panel>
+            <asp:Panel ID="PanelReport" runat="server">
+                    <rsweb:ReportViewer ID="ReportViewer1" runat="server" Font-Names="Verdana" Font-Size="8pt"
+                        Height="300px" ShowBackButton="False" ShowFindControls="False" ShowRefreshButton="False"
+                        ShowWaitControlCancelLink="False" ShowZoomControl="False" WaitMessageFont-Names="Verdana"
+                        WaitMessageFont-Size="14pt" Enabled="False"
+                        CssClass="aspNetDisabled" 
+                        Width="900px" KeepSessionAlive="True" ShowPageNavigationControls="True">
+                                        
+                                    <LocalReport EnableExternalImages="True">
+                                    </LocalReport>
+                                        
+                                    </rsweb:ReportViewer>
+                </asp:Panel> 
+        </ContentTemplate>
+    </asp:UpdatePanel>
+    <asp:SqlDataSource ID="SqlDataSourceSeleccion" runat="server" 
+        ConnectionString="<%$ ConnectionStrings:SQLConnection %>">
+    </asp:SqlDataSource>
+    <asp:SqlDataSource ID="SqlDataSourceSeleccion1" runat="server" 
+        ConnectionString="<%$ ConnectionStrings:SQLConnection %>">
+    </asp:SqlDataSource>
+        <asp:SqlDataSource ID="SqlDataSourceDatosCaminantesFiltro" runat="server" 
+        ConnectionString="<%$ ConnectionStrings:SQLConnection %>" 
+        SelectCommand="SELECT idPersonal, Caminante FROM [Vista_Caminantes] WHERE (Celular IS NOT NULL AND Celular <> '0') ORDER BY Apellido DESC"></asp:SqlDataSource>
+    <asp:SqlDataSource ID="SqlDataSourceDatosConceptosFiltro" runat="server" 
+        ConnectionString="<%$ ConnectionStrings:SQLConnection %>" 
+        SelectCommand="SELECT Concepto, Descripcion FROM [Vista_SelloutConceptos] ORDER BY Concepto"></asp:SqlDataSource>
+    <asp:SqlDataSource ID="SqlDataSourceDatosPSRFiltro" runat="server" 
+        ConnectionString="<%$ ConnectionStrings:SQLConnection %>" 
+        SelectCommand="SELECT idPSR, DetallePSR FROM [Vista_PSRActivos] WHERE NroPOS IS NOT NULL ORDER BY DetallePSR"></asp:SqlDataSource>
+    <asp:SqlDataSource ID="SqlDataSourceDatosMovimientos" runat="server" 
+        ConnectionString="<%$ ConnectionStrings:SQLConnection %>">
+    </asp:SqlDataSource>
+    <asp:SqlDataSource ID="SqlDataSourceDatosMovimientos6" runat="server" 
+        ConnectionString="<%$ ConnectionStrings:SQLConnection %>">
+    </asp:SqlDataSource>
+    </asp:Content>

@@ -1,0 +1,148 @@
+﻿<%@ Master Language="VB" AutoEventWireup="true" CodeBehind="Site.master.vb" Inherits="Coollogistics.SiteMaster" %>
+
+<%@ Register assembly="AjaxControlToolkit" namespace="AjaxControlToolkit" tagprefix="asp" %>
+
+<!DOCTYPE html>
+<html lang="es">
+    <head runat="server">
+        <meta charset="utf-8" />
+        <title><%: Page.Title %> - Transporte y Almacenamiento</title>
+        <link href="~/Content/themes/base/jquery.ui.all.css" rel="stylesheet" type="text/css" />
+        <link href="~/Content/Site.css" rel="stylesheet" type="text/css" />
+        <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+        
+        <meta name="viewport" content="width=device-width" />
+        <asp:ContentPlaceHolder runat="server" ID="HeadContent" />
+
+        <script type="text/javascript">
+
+            var scrollTop;
+
+            Sys.WebForms.PageRequestManager.getInstance().add_beginRequest(BeginRequestHandler);
+            Sys.WebForms.PageRequestManager.getInstance().add_endRequest(EndRequestHandler);
+
+            function BeginRequestHandler(sender, args) {
+                var m = document.getElementById('DivData');
+                scrollTop = m.scrollTop;
+            }
+
+            function EndRequestHandler(sender, args) {
+                var m = document.getElementById('DivData');
+                m.scrollTop = scrollTop;
+            }
+         </script>
+
+    </head>
+    <body>
+        <form runat="server">
+            <header>
+                <div class="content-wrapper">
+                    <div class="float-left">
+                        <asp:Image ID="Image1" runat="server" ImageUrl="~/i/CoolLogistics.jpg" />
+                    </div>
+                    <div class="float-right">
+                        <section id="login">
+                            <asp:LoginView runat="server" ViewStateMode="Disabled">
+                                <AnonymousTemplate>
+                                    <ul>                                        
+                                        <li><a runat="server" href="~/Account/Login.aspx">Ingresar</a></li>
+                                    </ul>
+                                </AnonymousTemplate>
+                                <LoggedInTemplate>
+                                    <p>
+                                        Hola, <a runat="server" class="username" href="~/Account/ChangePassword.aspx" title="Cambiar Contraseña"><asp:LoginName runat="server" CssClass="username" /></a>!
+                                        <asp:LoginStatus runat="server" LogoutAction="Redirect" LogoutText="Salir" LogoutPageUrl="~/" />
+                                    </p>
+                                </LoggedInTemplate>
+                            </asp:LoginView>
+                        </section>
+                        <nav>
+                            <ul id="menu">
+                                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" 
+                                    EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal" 
+                                    DynamicPopOutImageTextFormatString="Expandir {0}" 
+                                    ScrollDownText="Desplazar hacia abajo" ScrollUpText="Desplazar hacia arriba" 
+                                    StaticPopOutImageTextFormatString="Expandir {0}">
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/Default.aspx" Text="Principal" Value="Principal"/>
+                        <asp:MenuItem Text="Operaciones" Value="Importar Datos">
+                            <asp:MenuItem Text="Ingresos" Value="Ingresos" 
+                                NavigateUrl="~/Operaciones/Stock/Ingresos.aspx">
+                            </asp:MenuItem>
+                            <asp:MenuItem Text="Pedidos" Value="Pedidos" 
+                                NavigateUrl="~/Operaciones/Stock/Pedidos.aspx">
+                                <asp:MenuItem NavigateUrl="~/Operaciones/Stock/ImportarPedidos.aspx" 
+                                    Text="Importar" Value="Importar"></asp:MenuItem>
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Operaciones/Stock/AjusteStock.aspx" 
+                                Text="Ajuste Stock" Value="Ajuste Stock"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Parámetros" 
+                            Value="Parámetros">
+                            <asp:MenuItem Text="Clientes" Value="Clientes">
+                                <asp:MenuItem NavigateUrl="~/Parametros/Clientes/Clientes.aspx" Text="Clientes" 
+                                    Value="Clientes"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Clientes/Destinatarios.aspx" 
+                                    Text="Destinatarios" Value="Destinatarios"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Clientes/Domicilios.aspx" 
+                                    Text="Domicilios" Value="Domicilios"></asp:MenuItem>
+                                <asp:MenuItem Text="Artículos" Value="Artículos" 
+                                    NavigateUrl="~/Parametros/Clientes/Articulos.aspx"></asp:MenuItem>
+                            </asp:MenuItem>
+                            <asp:MenuItem Text="Fletes" Value="Fletes">
+                                <asp:MenuItem Text="Choferes" Value="Choferes" 
+                                    NavigateUrl="~/Parametros/Fletes/Choferes.aspx"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Fletes/Vehiculos.aspx" Text="Vehículos" 
+                                    Value="Vehículos"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Fletes/Semis.aspx" Text="Semis" 
+                                    Value="Semis"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Fletes/Transportes.aspx" 
+                                    Text="Transportes" Value="Transportes"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Fletes/Zonas.aspx" Text="Zonas" 
+                                    Value="Zonas"></asp:MenuItem>
+                            </asp:MenuItem>
+                            <asp:MenuItem Text="Stock" Value="Stock">
+                                <asp:MenuItem Text="Motivos" Value="Motivos" 
+                                    NavigateUrl="~/Parametros/Stock/Motivos_Movimientos.aspx"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Stock/Depositos.aspx" Text="Depósitos" 
+                                    Value="Depósitos"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Parametros/Stock/SectoresDepositos.aspx" 
+                                    Text="Sectores Depósitos" Value="Sectores Depósitos" Enabled="False" 
+                                    Selectable="False"></asp:MenuItem>
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/admin/access/access_rules.aspx" Text="Usuarios" 
+                                Value="Usuarios"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/AcercaDe.aspx" Text="Acerca de"/>
+                        <asp:MenuItem NavigateUrl="~/Contacto.aspx" Text="Contacto" Value="Contacto">
+                        </asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </header>
+            <div id="body">
+                <asp:ContentPlaceHolder runat="server" ID="FeaturedContent" />
+                <section class="content-wrapper main-content clear-fix">
+                    <asp:ContentPlaceHolder runat="server" ID="MainContent" />
+                </section>
+            </div>
+            <footer>
+                <div class="content-wrapper">
+                    <div class="float-left">
+                        <p>&copy; <%: DateTime.Now.Year %> - <a href="http://arcesoluciones.com.ar">Arce Soluciones</a> para Cool Logistics S.A.</p>
+                    </div>
+                    <div class="float-right">
+                        <ul id="social">
+                            <li><a href="http://facebook.com" class="facebook">Facebook</a></li>
+                            <li><a href="http://twitter.com" class="twitter">Twitter</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </footer>
+
+        </form>
+    </body>
+</html>

@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetHRutaNSE" targetNamespace="http://tempuri.org/DataSetHRutaNSE.xsd" xmlns:mstns="http://tempuri.org/DataSetHRutaNSE.xsd" xmlns="http://tempuri.org/DataSetHRutaNSE.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="SQLConnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SQLConnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.SQLConnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_PSRStockICBReponerNSETableAdapter" GeneratorDataComponentClassName="Vista_PSRStockICBReponerNSETableAdapter" Name="Vista_PSRStockICBReponerNSE" UserDataComponentName="Vista_PSRStockICBReponerNSETableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SQLConnection (Web.config)" DbObjectName="Districell.dbo.Vista_PSRStockICBReponerNSE" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT PSR, Caminante, ProximaVisita, ICB, Stock, Reponer, UltimaVisita, HoraUltimaVisita, NSE FROM dbo.Vista_PSRStockICBReponerNSE</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="PSR" DataSetColumn="PSR" />
+              <Mapping SourceColumn="Caminante" DataSetColumn="Caminante" />
+              <Mapping SourceColumn="ProximaVisita" DataSetColumn="ProximaVisita" />
+              <Mapping SourceColumn="ICB" DataSetColumn="ICB" />
+              <Mapping SourceColumn="Stock" DataSetColumn="Stock" />
+              <Mapping SourceColumn="Reponer" DataSetColumn="Reponer" />
+              <Mapping SourceColumn="UltimaVisita" DataSetColumn="UltimaVisita" />
+              <Mapping SourceColumn="HoraUltimaVisita" DataSetColumn="HoraUltimaVisita" />
+              <Mapping SourceColumn="NSE" DataSetColumn="NSE" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetHRutaNSE" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetHRutaNSE" msprop:Generator_UserDSName="DataSetHRutaNSE">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_PSRStockICBReponerNSE" msprop:Generator_TableClassName="Vista_PSRStockICBReponerNSEDataTable" msprop:Generator_TableVarName="tableVista_PSRStockICBReponerNSE" msprop:Generator_TablePropName="Vista_PSRStockICBReponerNSE" msprop:Generator_RowDeletingName="Vista_PSRStockICBReponerNSERowDeleting" msprop:Generator_RowChangingName="Vista_PSRStockICBReponerNSERowChanging" msprop:Generator_RowEvHandlerName="Vista_PSRStockICBReponerNSERowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_PSRStockICBReponerNSERowDeleted" msprop:Generator_UserTableName="Vista_PSRStockICBReponerNSE" msprop:Generator_RowChangedName="Vista_PSRStockICBReponerNSERowChanged" msprop:Generator_RowEvArgName="Vista_PSRStockICBReponerNSERowChangeEvent" msprop:Generator_RowClassName="Vista_PSRStockICBReponerNSERow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PSR" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPSR" msprop:Generator_ColumnPropNameInRow="PSR" msprop:Generator_ColumnPropNameInTable="PSRColumn" msprop:Generator_UserColumnName="PSR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="219" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Caminante" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnCaminante" msprop:Generator_ColumnPropNameInRow="Caminante" msprop:Generator_ColumnPropNameInTable="CaminanteColumn" msprop:Generator_UserColumnName="Caminante" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="202" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProximaVisita" msprop:Generator_ColumnVarNameInTable="columnProximaVisita" msprop:Generator_ColumnPropNameInRow="ProximaVisita" msprop:Generator_ColumnPropNameInTable="ProximaVisitaColumn" msprop:Generator_UserColumnName="ProximaVisita" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ICB" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnICB" msprop:Generator_ColumnPropNameInRow="ICB" msprop:Generator_ColumnPropNameInTable="ICBColumn" msprop:Generator_UserColumnName="ICB" type="xs:int" minOccurs="0" />
+              <xs:element name="Stock" msprop:Generator_ColumnVarNameInTable="columnStock" msprop:Generator_ColumnPropNameInRow="Stock" msprop:Generator_ColumnPropNameInTable="StockColumn" msprop:Generator_UserColumnName="Stock" type="xs:int" minOccurs="0" />
+              <xs:element name="Reponer" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnReponer" msprop:Generator_ColumnPropNameInRow="Reponer" msprop:Generator_ColumnPropNameInTable="ReponerColumn" msprop:Generator_UserColumnName="Reponer" type="xs:decimal" minOccurs="0" />
+              <xs:element name="UltimaVisita" msprop:Generator_ColumnVarNameInTable="columnUltimaVisita" msprop:Generator_ColumnPropNameInRow="UltimaVisita" msprop:Generator_ColumnPropNameInTable="UltimaVisitaColumn" msprop:Generator_UserColumnName="UltimaVisita" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="HoraUltimaVisita" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnHoraUltimaVisita" msprop:Generator_ColumnPropNameInRow="HoraUltimaVisita" msprop:Generator_ColumnPropNameInTable="HoraUltimaVisitaColumn" msprop:Generator_UserColumnName="HoraUltimaVisita" type="xs:duration" minOccurs="0" />
+              <xs:element name="NSE" msprop:Generator_ColumnVarNameInTable="columnNSE" msprop:Generator_ColumnPropNameInRow="NSE" msprop:Generator_ColumnPropNameInTable="NSEColumn" msprop:Generator_UserColumnName="NSE" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

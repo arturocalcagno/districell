@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetVentasCaminantesDias365" targetNamespace="http://tempuri.org/DataSetVentasCaminantesDias365.xsd" xmlns:mstns="http://tempuri.org/DataSetVentasCaminantesDias365.xsd" xmlns="http://tempuri.org/DataSetVentasCaminantesDias365.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="SQLConnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SQLConnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.SQLConnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_SelloutVentasCaminantesDias365TableAdapter" GeneratorDataComponentClassName="Vista_SelloutVentasCaminantesDias365TableAdapter" Name="Vista_SelloutVentasCaminantesDias365" UserDataComponentName="Vista_SelloutVentasCaminantesDias365TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SQLConnection (Web.config)" DbObjectName="Districell.dbo.Vista_SelloutVentasCaminantesDias365" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT Orden, idPersonal, AÑO, MES, DIA, VentaCaminante FROM dbo.Vista_SelloutVentasCaminantesDias365</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Orden" DataSetColumn="Orden" />
+              <Mapping SourceColumn="idPersonal" DataSetColumn="idPersonal" />
+              <Mapping SourceColumn="AÑO" DataSetColumn="AÑO" />
+              <Mapping SourceColumn="MES" DataSetColumn="MES" />
+              <Mapping SourceColumn="DIA" DataSetColumn="DIA" />
+              <Mapping SourceColumn="VentaCaminante" DataSetColumn="VentaCaminante" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetVentasCaminantesDias365" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetVentasCaminantesDias365" msprop:Generator_UserDSName="DataSetVentasCaminantesDias365">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_SelloutVentasCaminantesDias365" msprop:Generator_TableClassName="Vista_SelloutVentasCaminantesDias365DataTable" msprop:Generator_TableVarName="tableVista_SelloutVentasCaminantesDias365" msprop:Generator_RowChangedName="Vista_SelloutVentasCaminantesDias365RowChanged" msprop:Generator_TablePropName="Vista_SelloutVentasCaminantesDias365" msprop:Generator_RowDeletingName="Vista_SelloutVentasCaminantesDias365RowDeleting" msprop:Generator_RowChangingName="Vista_SelloutVentasCaminantesDias365RowChanging" msprop:Generator_RowEvHandlerName="Vista_SelloutVentasCaminantesDias365RowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_SelloutVentasCaminantesDias365RowDeleted" msprop:Generator_RowClassName="Vista_SelloutVentasCaminantesDias365Row" msprop:Generator_UserTableName="Vista_SelloutVentasCaminantesDias365" msprop:Generator_RowEvArgName="Vista_SelloutVentasCaminantesDias365RowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Orden" msprop:Generator_ColumnVarNameInTable="columnOrden" msprop:Generator_ColumnPropNameInRow="Orden" msprop:Generator_ColumnPropNameInTable="OrdenColumn" msprop:Generator_UserColumnName="Orden" type="xs:long" minOccurs="0" />
+              <xs:element name="idPersonal" msprop:Generator_ColumnVarNameInTable="columnidPersonal" msprop:Generator_ColumnPropNameInRow="idPersonal" msprop:Generator_ColumnPropNameInTable="idPersonalColumn" msprop:Generator_UserColumnName="idPersonal" type="xs:long" minOccurs="0" />
+              <xs:element name="AÑO" msprop:Generator_ColumnVarNameInTable="columnAÑO" msprop:Generator_ColumnPropNameInRow="AÑO" msprop:Generator_ColumnPropNameInTable="AÑOColumn" msprop:Generator_UserColumnName="AÑO" type="xs:int" minOccurs="0" />
+              <xs:element name="MES" msprop:Generator_ColumnVarNameInTable="columnMES" msprop:Generator_ColumnPropNameInRow="MES" msprop:Generator_ColumnPropNameInTable="MESColumn" msprop:Generator_UserColumnName="MES" type="xs:int" minOccurs="0" />
+              <xs:element name="DIA" msprop:Generator_ColumnVarNameInTable="columnDIA" msprop:Generator_ColumnPropNameInRow="DIA" msprop:Generator_ColumnPropNameInTable="DIAColumn" msprop:Generator_UserColumnName="DIA" type="xs:int" minOccurs="0" />
+              <xs:element name="VentaCaminante" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnVentaCaminante" msprop:Generator_ColumnPropNameInRow="VentaCaminante" msprop:Generator_ColumnPropNameInTable="VentaCaminanteColumn" msprop:Generator_UserColumnName="VentaCaminante" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

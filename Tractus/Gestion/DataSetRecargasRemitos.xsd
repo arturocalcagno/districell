@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetRecargasRemitos" targetNamespace="http://tempuri.org/DataSetRecargasRemitos.xsd" xmlns:mstns="http://tempuri.org/DataSetRecargasRemitos.xsd" xmlns="http://tempuri.org/DataSetRecargasRemitos.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="SQLConnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SQLConnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.SQLConnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_RecargasRemitosTableAdapter" GeneratorDataComponentClassName="Vista_RecargasRemitosTableAdapter" Name="Vista_RecargasRemitos" UserDataComponentName="Vista_RecargasRemitosTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SQLConnection (Web.config)" DbObjectName="Districell.dbo.Vista_RecargasRemitos" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT idRecarga, NIM, NSE, FechaAcreditacion, RemitoCaminante FROM dbo.Vista_RecargasRemitos</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="idRecarga" DataSetColumn="idRecarga" />
+              <Mapping SourceColumn="NIM" DataSetColumn="NIM" />
+              <Mapping SourceColumn="NSE" DataSetColumn="NSE" />
+              <Mapping SourceColumn="FechaAcreditacion" DataSetColumn="FechaAcreditacion" />
+              <Mapping SourceColumn="RemitoCaminante" DataSetColumn="RemitoCaminante" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetRecargasRemitos" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetRecargasRemitos" msprop:Generator_UserDSName="DataSetRecargasRemitos">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_RecargasRemitos" msprop:Generator_TableClassName="Vista_RecargasRemitosDataTable" msprop:Generator_TableVarName="tableVista_RecargasRemitos" msprop:Generator_TablePropName="Vista_RecargasRemitos" msprop:Generator_RowDeletingName="Vista_RecargasRemitosRowDeleting" msprop:Generator_RowChangingName="Vista_RecargasRemitosRowChanging" msprop:Generator_RowEvHandlerName="Vista_RecargasRemitosRowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_RecargasRemitosRowDeleted" msprop:Generator_UserTableName="Vista_RecargasRemitos" msprop:Generator_RowChangedName="Vista_RecargasRemitosRowChanged" msprop:Generator_RowEvArgName="Vista_RecargasRemitosRowChangeEvent" msprop:Generator_RowClassName="Vista_RecargasRemitosRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idRecarga" msprop:Generator_ColumnVarNameInTable="columnidRecarga" msprop:Generator_ColumnPropNameInRow="idRecarga" msprop:Generator_ColumnPropNameInTable="idRecargaColumn" msprop:Generator_UserColumnName="idRecarga" type="xs:long" minOccurs="0" />
+              <xs:element name="NIM" msprop:Generator_ColumnVarNameInTable="columnNIM" msprop:Generator_ColumnPropNameInRow="NIM" msprop:Generator_ColumnPropNameInTable="NIMColumn" msprop:Generator_UserColumnName="NIM" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NSE" msprop:Generator_ColumnVarNameInTable="columnNSE" msprop:Generator_ColumnPropNameInRow="NSE" msprop:Generator_ColumnPropNameInTable="NSEColumn" msprop:Generator_UserColumnName="NSE" type="xs:decimal" minOccurs="0" />
+              <xs:element name="FechaAcreditacion" msprop:Generator_ColumnVarNameInTable="columnFechaAcreditacion" msprop:Generator_ColumnPropNameInRow="FechaAcreditacion" msprop:Generator_ColumnPropNameInTable="FechaAcreditacionColumn" msprop:Generator_UserColumnName="FechaAcreditacion" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="RemitoCaminante" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnRemitoCaminante" msprop:Generator_ColumnPropNameInRow="RemitoCaminante" msprop:Generator_ColumnPropNameInTable="RemitoCaminanteColumn" msprop:Generator_UserColumnName="RemitoCaminante" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetRecargas" targetNamespace="http://tempuri.org/DataSetRecargas.xsd" xmlns:mstns="http://tempuri.org/DataSetRecargas.xsd" xmlns="http://tempuri.org/DataSetRecargas.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="SQLConnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SQLConnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.SQLConnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="Vista_RecargasTableAdapter" GeneratorDataComponentClassName="Vista_RecargasTableAdapter" Name="Vista_Recargas" UserDataComponentName="Vista_RecargasTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SQLConnection (Web.config)" DbObjectName="Districell.dbo.Vista_Recargas" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT idRecarga, NIM, NSE, Promo, NombreEntidad, FechaAcreditacion, Monto, PrimeraCarga, FechaRtoCaminante, RemitoCaminante, Caminante, PrimerCarga, CodigoPSR, NombrePSR FROM dbo.Vista_Recargas</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="idRecarga" DataSetColumn="idRecarga" />
+              <Mapping SourceColumn="NIM" DataSetColumn="NIM" />
+              <Mapping SourceColumn="NSE" DataSetColumn="NSE" />
+              <Mapping SourceColumn="Promo" DataSetColumn="Promo" />
+              <Mapping SourceColumn="NombreEntidad" DataSetColumn="NombreEntidad" />
+              <Mapping SourceColumn="FechaAcreditacion" DataSetColumn="FechaAcreditacion" />
+              <Mapping SourceColumn="Monto" DataSetColumn="Monto" />
+              <Mapping SourceColumn="PrimeraCarga" DataSetColumn="PrimeraCarga" />
+              <Mapping SourceColumn="FechaRtoCaminante" DataSetColumn="FechaRtoCaminante" />
+              <Mapping SourceColumn="RemitoCaminante" DataSetColumn="RemitoCaminante" />
+              <Mapping SourceColumn="Caminante" DataSetColumn="Caminante" />
+              <Mapping SourceColumn="PrimerCarga" DataSetColumn="PrimerCarga" />
+              <Mapping SourceColumn="CodigoPSR" DataSetColumn="CodigoPSR" />
+              <Mapping SourceColumn="NombrePSR" DataSetColumn="NombrePSR" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetRecargas" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetRecargas" msprop:Generator_UserDSName="DataSetRecargas">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vista_Recargas" msprop:Generator_TableClassName="Vista_RecargasDataTable" msprop:Generator_TableVarName="tableVista_Recargas" msprop:Generator_TablePropName="Vista_Recargas" msprop:Generator_RowDeletingName="Vista_RecargasRowDeleting" msprop:Generator_RowChangingName="Vista_RecargasRowChanging" msprop:Generator_RowEvHandlerName="Vista_RecargasRowChangeEventHandler" msprop:Generator_RowDeletedName="Vista_RecargasRowDeleted" msprop:Generator_UserTableName="Vista_Recargas" msprop:Generator_RowChangedName="Vista_RecargasRowChanged" msprop:Generator_RowEvArgName="Vista_RecargasRowChangeEvent" msprop:Generator_RowClassName="Vista_RecargasRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idRecarga" msprop:Generator_ColumnVarNameInTable="columnidRecarga" msprop:Generator_ColumnPropNameInRow="idRecarga" msprop:Generator_ColumnPropNameInTable="idRecargaColumn" msprop:Generator_UserColumnName="idRecarga" type="xs:long" minOccurs="0" />
+              <xs:element name="NIM" msprop:Generator_ColumnVarNameInTable="columnNIM" msprop:Generator_ColumnPropNameInRow="NIM" msprop:Generator_ColumnPropNameInTable="NIMColumn" msprop:Generator_UserColumnName="NIM" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NSE" msprop:Generator_ColumnVarNameInTable="columnNSE" msprop:Generator_ColumnPropNameInRow="NSE" msprop:Generator_ColumnPropNameInTable="NSEColumn" msprop:Generator_UserColumnName="NSE" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Promo" msprop:Generator_ColumnVarNameInTable="columnPromo" msprop:Generator_ColumnPropNameInRow="Promo" msprop:Generator_ColumnPropNameInTable="PromoColumn" msprop:Generator_UserColumnName="Promo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NombreEntidad" msprop:Generator_ColumnVarNameInTable="columnNombreEntidad" msprop:Generator_ColumnPropNameInRow="NombreEntidad" msprop:Generator_ColumnPropNameInTable="NombreEntidadColumn" msprop:Generator_UserColumnName="NombreEntidad" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FechaAcreditacion" msprop:Generator_ColumnVarNameInTable="columnFechaAcreditacion" msprop:Generator_ColumnPropNameInRow="FechaAcreditacion" msprop:Generator_ColumnPropNameInTable="FechaAcreditacionColumn" msprop:Generator_UserColumnName="FechaAcreditacion" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Monto" msprop:Generator_ColumnVarNameInTable="columnMonto" msprop:Generator_ColumnPropNameInRow="Monto" msprop:Generator_ColumnPropNameInTable="MontoColumn" msprop:Generator_UserColumnName="Monto" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PrimeraCarga" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPrimeraCarga" msprop:Generator_ColumnPropNameInRow="PrimeraCarga" msprop:Generator_ColumnPropNameInTable="PrimeraCargaColumn" msprop:Generator_UserColumnName="PrimeraCarga" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FechaRtoCaminante" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnFechaRtoCaminante" msprop:Generator_ColumnPropNameInRow="FechaRtoCaminante" msprop:Generator_ColumnPropNameInTable="FechaRtoCaminanteColumn" msprop:Generator_UserColumnName="FechaRtoCaminante" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="RemitoCaminante" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnRemitoCaminante" msprop:Generator_ColumnPropNameInRow="RemitoCaminante" msprop:Generator_ColumnPropNameInTable="RemitoCaminanteColumn" msprop:Generator_UserColumnName="RemitoCaminante" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Caminante" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnCaminante" msprop:Generator_ColumnPropNameInRow="Caminante" msprop:Generator_ColumnPropNameInTable="CaminanteColumn" msprop:Generator_UserColumnName="Caminante" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="202" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PrimerCarga" msprop:Generator_ColumnVarNameInTable="columnPrimerCarga" msprop:Generator_ColumnPropNameInRow="PrimerCarga" msprop:Generator_ColumnPropNameInTable="PrimerCargaColumn" msprop:Generator_UserColumnName="PrimerCarga" type="xs:boolean" minOccurs="0" />
+              <xs:element name="CodigoPSR" msprop:Generator_ColumnVarNameInTable="columnCodigoPSR" msprop:Generator_ColumnPropNameInRow="CodigoPSR" msprop:Generator_ColumnPropNameInTable="CodigoPSRColumn" msprop:Generator_UserColumnName="CodigoPSR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NombrePSR" msprop:Generator_ColumnVarNameInTable="columnNombrePSR" msprop:Generator_ColumnPropNameInRow="NombrePSR" msprop:Generator_ColumnPropNameInTable="NombrePSRColumn" msprop:Generator_UserColumnName="NombrePSR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
